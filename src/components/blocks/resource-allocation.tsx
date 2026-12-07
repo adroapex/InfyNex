@@ -6,9 +6,9 @@ import { cn } from "@/lib/utils";
 
 const topItems = [
   {
-    title: "Reusable issue templates.",
+    title: "MSEB Electrical Work",
     description:
-      "Draft lightning-fast documents with our Smart Instructions and Templates.",
+      "Expertise in industrial electrical solutions and execution of MSEB-related projects with high standards.",
     images: [
       {
         src: "/resource-allocation/templates.webp",
@@ -22,8 +22,9 @@ const topItems = [
     fade: [""],
   },
   {
-    title: "Simplify your stack.",
-    description: "No more Confluence, SharePoint, or Microsoft Word.",
+    title: "Sourcing & Procurement",
+    description:
+      "Comprehensive supplier development and procurement of electrical components globally.",
     images: [
       { src: "/logos/jira.svg", alt: "Jira logo", width: 48, height: 48 },
       { src: "/logos/excel.svg", alt: "Excel logo", width: 48, height: 48 },
@@ -62,9 +63,9 @@ const topItems = [
 
 const bottomItems = [
   {
-    title: "Graveyard it.",
+    title: "Lighting Import",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do.",
+      "Sourcing high-quality decorative lighting, chandeliers, and fixtures for diverse industrial and commercial needs.",
     images: [
       {
         src: "/resource-allocation/graveyard.webp",
@@ -78,9 +79,9 @@ const bottomItems = [
     fade: ["bottom"],
   },
   {
-    title: "Task discussions.",
+    title: "Manufacturing Excellence",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.",
+      "Led by Vaibhav Nevase (Proprietor) and Prathamesh Patil (Project Lead, Manufacturing).",
     images: [
       {
         src: "/resource-allocation/discussions.webp",
@@ -94,9 +95,9 @@ const bottomItems = [
     fade: [""],
   },
   {
-    title: "Notifications.",
+    title: "Future Expansion",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.",
+      "Expanding into India-based manufacturing of electrical insulators and exploring rubber injection molding machinery.",
     images: [
       {
         src: "/resource-allocation/notifications.webp",
@@ -119,8 +120,12 @@ export const ResourceAllocation = () => {
     >
       <div className="">
         <h2 className="container text-center text-3xl tracking-tight text-balance sm:text-4xl md:text-5xl lg:text-6xl">
-          Mainline your resource allocation and execution
+          Our Capabilities
         </h2>
+        <p className="text-muted-foreground container mt-4 max-w-2xl text-center text-pretty">
+          Discover our extensive global network for procuring high-quality
+          electrical components and lighting solutions tailored for your industry.
+        </p>
 
         <div className="mt-8 md:mt-12 lg:mt-20">
           <DashedLine
@@ -176,8 +181,8 @@ const Item = ({ item, isLast, className }: ItemProps) => {
       )}
     >
       <div className="title-container text-balance">
-        <h3 className="inline font-semibold">{item.title} </h3>
-        <span className="text-muted-foreground"> {item.description}</span>
+        <h3 className="font-semibold">{item.title}</h3>
+        <p className="text-muted-foreground mt-1">{item.description}</p>
       </div>
 
       {item.fade.includes("bottom") && (

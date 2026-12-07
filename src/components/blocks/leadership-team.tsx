@@ -8,7 +8,7 @@ const leadershipTeam = [
   },
   {
     name: "Vaibhav Nevase",
-    company: "Founder & CEO",
+    company: "Proprietor",
     image: "/leadership-team/4.webp",
   },
   // {

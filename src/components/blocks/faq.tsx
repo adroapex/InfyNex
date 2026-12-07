@@ -65,14 +65,16 @@ export const FAQ = ({
   headerTag = "h2",
   className,
   className2,
+  containerClassName = "container max-w-5xl",
 }: {
   headerTag?: "h1" | "h2";
   className?: string;
   className2?: string;
+  containerClassName?: string;
 }) => {
   return (
     <section className={cn("py-28 lg:py-32", className)}>
-      <div className="container max-w-5xl">
+      <div className={containerClassName}>
         <div className={cn("mx-auto grid gap-16 lg:grid-cols-2", className2)}>
           <div className="space-y-4">
             {headerTag === "h1" ? (

@@ -7,10 +7,8 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 import { ChevronRight } from "lucide-react";
-// import { FaGithub } from "react-icons/fa6";
 
-// import { ThemeToggle } from "@/components/theme-toggle";
-// import { Button } from "@/components/ui/button";
+import { Button } from "@/components/ui/button";
 import {
   NavigationMenu,
   NavigationMenuContent,
@@ -32,29 +30,27 @@ interface NavItem {
 }
 
 const ITEMS: NavItem[] = [
-  // {
-  //   label: "Features",
-  //   href: "#features",
-  //   dropdownItems: [
-  //     {
-  //       title: "Modern product teams",
-  //       href: "/#feature-modern-teams",
-  //       description:
-  //         "Mainline is built on the habits that make the best product teams successful",
-  //     },
-  //     {
-  //       title: "Resource Allocation",
-  //       href: "/#resource-allocation",
-  //       description: "Mainline your resource allocation and execution",
-  //     },
-  //   ],
-  // },
+  {
+    label: "Features",
+    href: "/#feature-modern-teams",
+    dropdownItems: [
+      {
+        title: "Comprehensive Electrical Solution",
+        href: "/#feature-modern-teams",
+        description:
+          "Industrial electrical installations, global lighting sourcing, and future manufacturing.",
+      },
+      {
+        title: "Our Capabilities",
+        href: "/#resource-allocation",
+        description: "Explore our electrical, sourcing, and manufacturing capabilities.",
+      },
+    ],
+  },
   { label: "Services", href: "/services" },
   { label: "Sourcing", href: "/sourcing" },
   { label: "About Us", href: "/about" },
-  // { label: "Pricing", href: "/pricing" },
-  // { label: "FAQ", href: "/faq" },
-  { label: "Contact", href: "/contact" },
+  { label: "FAQ", href: "/faq" },
 ];
 
 export const Navbar = () => {
@@ -65,12 +61,12 @@ export const Navbar = () => {
   return (
     <section
       className={cn(
-        "bg-background/70 absolute left-1/2 z-50 w-[min(90%,700px)] -translate-x-1/2 rounded-4xl border backdrop-blur-md transition-all duration-300",
+        "bg-background/70 absolute left-1/2 z-50 w-[min(90%,700px)] -translate-x-1/2 rounded-4xl border backdrop-blur-md transition-all duration-300 lg:w-[min(90%,880px)]",
         "top-5 lg:top-12",
       )}
     >
-      <div className="flex items-center justify-between px-6 py-3">
-        <Link href="/" className="flex shrink-0 items-center gap-2">
+      <div className="flex items-center gap-4 px-6 py-3">
+        <Link href="/" className="mr-auto flex shrink-0 items-center gap-2">
           <Image
             src="/logo.svg"
             alt="logo"
@@ -82,7 +78,7 @@ export const Navbar = () => {
 
         {/* Desktop Navigation */}
         <NavigationMenu className="max-lg:hidden">
-          <NavigationMenuList>
+          <NavigationMenuList className="whitespace-nowrap">
             {ITEMS.map((link) =>
               link.dropdownItems ? (
                 <NavigationMenuItem key={link.label} className="">
@@ -130,28 +126,25 @@ export const Navbar = () => {
           </NavigationMenuList>
         </NavigationMenu>
 
-        {/* Auth Buttons */}
         <div className="flex items-center gap-2.5">
-          {/* <ThemeToggle /> */}
-          {/* <Link href="/contact" className="max-lg:hidden">
-            <Button variant="outline">
-              <span className="relative z-10">Contact Us</span>
-            </Button>
-          </Link>
-          <a
-            href="https://github.com/shadcnblocks/mainline-nextjs-template"
-            className="text-muted-foreground hover:text-foreground transition-colors"
-          >
-            <FaGithub className="size-4" />
-            <span className="sr-only">GitHub</span>
-          </a> */}
+          <Button asChild className="max-lg:hidden">
+            <Link href="/contact">Get a Quote</Link>
+          </Button>
 
           {/* Hamburger Menu Button (Mobile Only) */}
           <button
+            type="button"
+            aria-expanded={isMenuOpen}
+            aria-controls="mobile-navigation"
             className="text-muted-foreground relative flex size-8 lg:hidden"
-            onClick={() => setIsMenuOpen(!isMenuOpen)}
+            onClick={() => {
+              setIsMenuOpen(!isMenuOpen);
+              setOpenDropdown(null);
+            }}
           >
-            <span className="sr-only">Open main menu</span>
+            <span className="sr-only">
+              {isMenuOpen ? "Close main menu" : "Open main menu"}
+            </span>
             <div className="absolute top-1/2 left-1/2 block w-[18px] -translate-x-1/2 -translate-y-1/2">
               <span
                 aria-hidden="true"
@@ -172,8 +165,10 @@ export const Navbar = () => {
 
       {/*  Mobile Menu Navigation */}
       <div
+        id="mobile-navigation"
+        inert={!isMenuOpen}
         className={cn(
-          "bg-background fixed inset-x-0 top-[calc(100%+1rem)] flex flex-col rounded-2xl border p-6 transition-all duration-300 ease-in-out lg:hidden",
+          "bg-background fixed inset-x-0 top-[calc(100%+1rem)] flex max-h-[calc(100dvh-7rem)] flex-col overflow-y-auto rounded-2xl border p-6 transition-all duration-300 ease-in-out lg:hidden",
           isMenuOpen
             ? "visible translate-y-0 opacity-100"
             : "invisible -translate-y-4 opacity-0",
@@ -184,6 +179,8 @@ export const Navbar = () => {
             link.dropdownItems ? (
               <div key={link.label} className="py-4 first:pt-0 last:pb-0">
                 <button
+                  type="button"
+                  aria-expanded={openDropdown === link.label}
                   onClick={() =>
                     setOpenDropdown(
                       openDropdown === link.label ? null : link.label,
@@ -200,6 +197,7 @@ export const Navbar = () => {
                   />
                 </button>
                 <div
+                  inert={openDropdown !== link.label}
                   className={cn(
                     "overflow-hidden transition-all duration-300",
                     openDropdown === link.label
@@ -246,7 +244,12 @@ export const Navbar = () => {
               </Link>
             ),
           )}
-        </nav>  
+        </nav>
+        <Button asChild className="mt-4 self-start">
+          <Link href="/contact" onClick={() => setIsMenuOpen(false)}>
+            Get a Quote
+          </Link>
+        </Button>
       </div>
     </section>
   );

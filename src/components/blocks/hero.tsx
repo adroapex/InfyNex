@@ -45,7 +45,8 @@ export const Hero = () => {
           </h1>
 
           <p className="text-muted-foreground text-1xl mt-5 md:text-3xl">
-            We manufacture high-quality electrical and industrial products for a wide range of applications.
+            Powering the future with trusted electrical solutions, global sourcing,
+            and advanced manufacturing.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-4 lg:flex-nowrap">

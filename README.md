@@ -1,6 +1,6 @@
 # Mainline Next.js Template
 
-Mainline is a free template built with shadcn/ui, Tailwind 4 and Next.js 15.
+Mainline is a free template built with shadcn/ui, Tailwind 4 and Next.js 16.
 
 - [Demo](https://mainline-nextjs-template.vercel.app/)
 - [Documentation](https://docs.shadcnblocks.com/templates/getting-started)
@@ -10,8 +10,10 @@ Mainline is a free template built with shadcn/ui, Tailwind 4 and Next.js 15.
 
 ## Getting Started
 
+Use Node.js 26.13.1 LTS and npm 12.2.3 for local development. The project records these versions in `.node-version` and `package.json`.
+
 ```bash
-npm install
+npm ci
 ```
 
 ```bash
@@ -24,7 +26,7 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 ### Core Technology Stack
 
-- **Next.js 15** with App Router
+- **Next.js 16** with App Router
 - **Tailwind CSS 4** for styling
 - **shadcn/ui** components
 - **TypeScript** support
