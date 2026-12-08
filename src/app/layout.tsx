@@ -7,6 +7,7 @@ import { Footer } from "@/components/blocks/footer";
 import { Navbar } from "@/components/blocks/navbar";
 import { StyleGlideProvider } from "@/components/styleglide-provider";
 import { ThemeProvider } from "@/components/theme-provider";
+import { site } from "@/lib/site";
 import "@/styles/globals.css";
 
 const dmSans = localFont({
@@ -62,63 +63,22 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(site.url),
   title: {
-    default: "InfyNex Electrical Industries",
-    template: "%s | InfyNex",
+    default: site.title,
+    template: `%s | ${site.shortName}`,
   },
-  description: "Building the Future of Electrical Solutions",
-  keywords: [
-    "Next.js",
-    "nextjs template",
-    "nextjs theme",
-    "nextjs starter",
-    "shadcn template",
-    "shadcn theme",
-    "shadcn starter",
-    "tailwind template",
-    "tailwind theme",
-    "tailwind starter",
-    "mdx template",
-    "mdx theme",
-    "mdx starter",
-  ],
-  authors: [{ name: "shadcnblocks.com" }],
-  creator: "shadcnblocks.com",
-  publisher: "shadcnblocks.com",
-  robots: {
-    index: true,
-    follow: true,
-  },
+  description: site.description,
+  authors: [{ name: site.name }],
+  publisher: site.name,
   icons: {
     icon: [
-      { url: "/favicon/favicon.ico", sizes: "48x48" },
-      { url: "/favicon/favicon.svg", type: "image/svg+xml" },
-      { url: "/favicon/favicon-96x96.png", sizes: "96x96", type: "image/png" },
-      { url: "/favicon/favicon.svg", type: "image/svg+xml" },
       { url: "/favicon/favicon.ico" },
+      { url: "/favicon/favicon.svg", type: "image/svg+xml" },
+      { url: "/favicon/android-chrome-192x192.png", sizes: "192x192", type: "image/png" },
     ],
     apple: [{ url: "/favicon/apple-touch-icon.png", sizes: "180x180" }],
     shortcut: [{ url: "/favicon/favicon.ico" }],
-  },
-  openGraph: {
-    title: "InfyNex Electrical Industries",
-    description: "Building the Future of Electrical Solutions",
-    siteName: "InfyNex ",
-    images: [
-      {
-        url: "/og-image.jpg",
-        width: 1200,
-        height: 630,
-        alt: "InfyNex Electrical Industries",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "InfyNex Electrical Industries",
-    description: "Building the Future of Electrical Solutions",
-    images: ["/og-image.jpg"],
-    creator: "@imuric",
   },
 };
 

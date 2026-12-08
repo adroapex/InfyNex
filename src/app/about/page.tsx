@@ -3,6 +3,9 @@ import About from "@/components/blocks/about";
 import { AboutHero } from "@/components/blocks/about-hero";
 import { LeadershipTeam } from "@/components/blocks/leadership-team";
 import { DashedLine } from "@/components/dashed-line";
+import { pageMetadata } from "@/lib/site";
+
+export const metadata = pageMetadata("/about");
 
 export default function AboutPage() {
   return (

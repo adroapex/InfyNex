@@ -9,16 +9,19 @@ import { Card, CardContent } from "@/components/ui/card";
 
 const items = [
   {
-    title: "Purpose-built for product development",
+    title: "Industrial Electrical Projects",
     image: "/features/triage-card.svg",
+    href: "/services#industrial-electrical",
   },
   {
-    title: "Manage projects end-to-end",
+    title: "Electrical Component Sourcing",
     image: "/features/cycle-card.svg",
+    href: "/sourcing#electrical-components",
   },
   {
-    title: "Build momentum and healthy habits",
+    title: "Decorative Lighting Imports",
     image: "/features/overview-card.svg",
+    href: "/sourcing#lighting",
   },
 ];
 
@@ -51,7 +54,7 @@ export const Features = () => {
                   <div className="relative aspect-[1.28/1] overflow-hidden">
                     <Image
                       src={item.image}
-                      alt={`${item.title} interface`}
+                      alt=""
                       fill
                       className="object-cover object-left-top ps-4 pt-2"
                     />
@@ -59,7 +62,7 @@ export const Features = () => {
                   </div>
 
                   <Link
-                    href="#"
+                    href={item.href}
                     className={
                       "group flex items-center justify-between gap-4 pe-4 pt-4 md:pe-6 md:pt-6"
                     }

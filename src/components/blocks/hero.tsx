@@ -13,23 +13,23 @@ import { Button } from "@/components/ui/button";
 
 const features = [
   {
-    title: "Tailored workflows",
-    description: "Track progress across custom issue flows for your team.",
+    title: "Industrial electrical work",
+    description: "Electrical installations and MSEB-related project execution.",
     icon: CircleDot,
   },
   {
-    title: "Cross-team projects",
-    description: "Collaborate across teams and departments.",
+    title: "Global component sourcing",
+    description: "Supplier development and procurement for electrical components.",
     icon: Blend,
   },
   {
-    title: "Milestones",
-    description: "Break projects down into concrete phases.",
+    title: "Lighting imports",
+    description: "Decorative lighting, chandeliers, and fixtures sourced globally.",
     icon: Diamond,
   },
   {
-    title: "Progress insights",
-    description: "Track scope, velocity, and progress over time.",
+    title: "Manufacturing development",
+    description: "Exploring electrical insulator manufacturing in India.",
     icon: ChartNoAxesColumn,
   },
 ];
@@ -61,7 +61,7 @@ export const Hero = () => {
               asChild
             >
               <a
-                href="https://shadcnblocks.com"
+                href="/services"
                 className="max-w-56 truncate text-start md:max-w-none"
               >
                 Explore Services

@@ -10,52 +10,47 @@ import { cn } from "@/lib/utils";
 
 const categories = [
   {
-    title: "Support",
+    title: "Electrical services",
     questions: [
       {
-        question: "How do I update my account without breaking my laptop?",
+        question: "What electrical services does InfyNex offer?",
         answer:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus voluptates deserunt officia temporibus dignissimos.",
+          "InfyNex works on industrial electrical installations and MSEB-related projects. We also help businesses procure electrical components and source lighting for industrial and commercial projects.",
       },
       {
-        question: "Is support free, or do I need to Google everything?",
+        question: "Can InfyNex help with an MSEB-related project?",
         answer:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus voluptates deserunt officia temporibus dignissimos.",
-      },
-      {
-        question: "Are you going to be subsumed by AI?",
-        answer:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus voluptates deserunt officia temporibus dignissimos.",
+          "Yes. We have experience executing MSEB-related electrical projects. Share your site location and project requirements so we can discuss the scope.",
       },
     ],
   },
   {
-    title: "Your account",
+    title: "Sourcing and lighting",
     questions: [
       {
-        question: "Is support free, or do I need to Google everything?",
+        question: "Can InfyNex source electrical components from overseas?",
         answer:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus voluptates deserunt officia temporibus dignissimos.",
+          "Yes. We work with a global supplier network to source electrical components. Include specifications, quantities, and any preferred brands in your inquiry.",
       },
       {
-        question: "Are you going to be subsumed by AI?",
+        question: "What types of lighting can InfyNex source?",
         answer:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus voluptates deserunt officia temporibus dignissimos.",
+          "We source decorative lighting, chandeliers, and fixtures for industrial and commercial projects. Share your preferred style, dimensions, and quantity when you contact us.",
       },
     ],
   },
   {
-    title: "Other questions",
+    title: "Quotes and contact",
     questions: [
       {
-        question: "Is support free, or do I need to Google everything?",
+        question: "How do I request a quote?",
         answer:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus voluptates deserunt officia temporibus dignissimos.",
+          "Use the contact form to describe your project or sourcing request. Include the location, required quantities or scope, and any target dates you have.",
       },
       {
-        question: "Are you going to be subsumed by AI?",
+        question: "Where is InfyNex based?",
         answer:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus voluptates deserunt officia temporibus dignissimos.",
+          "InfyNex Electrical Industries is based in Shirwal, Satara, Maharashtra, India.",
       },
     ],
   },
@@ -101,11 +96,15 @@ export const FAQ = ({
                 <h3 className="text-muted-foreground border-b py-4">
                   {category.title}
                 </h3>
-                <Accordion type="single" collapsible className="w-full">
+                <Accordion
+                  type="single"
+                  collapsible
+                  className="w-full [&_[role=region][data-state=closed]]:hidden"
+                >
                   {category.questions.map((item, i) => (
                     <AccordionItem key={i} value={`${categoryIndex}-${i}`}>
                       <AccordionTrigger>{item.question}</AccordionTrigger>
-                      <AccordionContent className="text-muted-foreground">
+                      <AccordionContent forceMount className="text-muted-foreground">
                         {item.answer}
                       </AccordionContent>
                     </AccordionItem>

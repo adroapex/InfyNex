@@ -1,21 +1,17 @@
 import { DashedLine } from "@/components/dashed-line";
 
-const stats = [
+const focusAreas = [
   {
-    value: "$150M",
-    label: "Raised",
+    title: "Electrical projects",
+    description: "Industrial installations and MSEB-related work",
   },
   {
-    value: "20K",
-    label: "Companies",
+    title: "Global sourcing",
+    description: "Electrical components and decorative lighting imports",
   },
   {
-    value: "1.3B",
-    label: "Monthly transactions",
-  },
-  {
-    value: "1.5K",
-    label: "Connections per minute",
+    title: "Manufacturing development",
+    description: "Planning for electrical insulator production in India",
   },
 ];
 
@@ -33,7 +29,7 @@ export function AboutHero() {
           </p>
 
           <p className="text-muted-foreground mt-8 hidden max-w-lg space-y-6 text-lg text-balance md:block lg:mt-12">
-            InfyNex Electric Industries is an India-based company focused on electrical and industrial solutions, with a growing emphasis on global sourcing and manufacturing. Built on practical field experience, the company is now expanding into structured business operations including supplier development and product sourcing.
+            InfyNex Electrical Industries is an India-based company focused on electrical and industrial solutions, with a growing emphasis on global sourcing and manufacturing. Built on practical field experience, the company is now expanding into structured business operations including supplier development and product sourcing.
           </p>
         </div>
 
@@ -48,12 +44,12 @@ export function AboutHero() {
             orientation="horizontal"
             className="absolute top-0 lg:hidden"
           />
-          {stats.map((stat) => (
-            <div key={stat.label} className="flex flex-col gap-1">
-              <div className="font-display text-4xl tracking-wide md:text-5xl">
-                {stat.value}
+          {focusAreas.map((area) => (
+            <div key={area.title} className="flex flex-col gap-1">
+              <div className="font-display text-xl font-semibold md:text-2xl">
+                {area.title}
               </div>
-              <div className="text-muted-foreground">{stat.label}</div>
+              <div className="text-muted-foreground">{area.description}</div>
             </div>
           ))}
         </div>

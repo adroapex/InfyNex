@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
+import type { Metadata } from "next";
 import { FcGoogle } from "react-icons/fc";
 
 import { Background } from "@/components/background";
@@ -8,6 +9,11 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Input } from "@/components/ui/input";
+
+export const metadata: Metadata = {
+  title: "Log In",
+  robots: { index: false, follow: true },
+};
 
 const Login = () => {
   return (

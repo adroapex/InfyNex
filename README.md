@@ -1,12 +1,6 @@
-# Mainline Next.js Template
+# InfyNex Electrical Industries Website 2026
 
-Mainline is a free template built with shadcn/ui, Tailwind 4 and Next.js 16.
-
-- [Demo](https://mainline-nextjs-template.vercel.app/)
-- [Documentation](https://docs.shadcnblocks.com/templates/getting-started)
-- [Figma](https://www.figma.com/design/cFCLMj7DFv0sK7EVsqKeTa/Mainline?node-id=23250-13201&t=I1nAdchDpknii5Bd-1)
-
-![Mainline NextJS Template screenshot](./public/og-image.jpg)
+The company website presents InfyNex’s industrial electrical solutions, lighting, global sourcing, and manufacturing capabilities. Visitors can contact the team to discuss a project or request a quote.
 
 ## Getting Started
 
@@ -61,7 +55,7 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 - Hero section
 - Logo showcase/marquee
 - Features section
-- Resource allocation section
+- Capabilities section
 - Testimonials with carousel
 - Pricing table
 - FAQ with accordion

@@ -28,10 +28,10 @@ const plans = [
     yearlyPrice: "$6",
     features: [
       "All free plan features and...",
-      "Mainline AI",
+      "AI assistance",
       "Unlimited teams",
       "Unlimited issues and file uploads",
-      "Mainline Insights",
+      "Usage insights",
       "Admin roles",
     ],
   },
@@ -41,8 +41,8 @@ const plans = [
     yearlyPrice: "$6",
     features: [
       "All free plan features and...",
-      "Mainline AI",
-      "Supermainline AGI",
+      "AI assistance",
+      "Advanced automation",
       "Free daily catered lunch",
       "random HIPPA audits",
     ],
@@ -60,9 +60,7 @@ export const Pricing = ({ className }: { className?: string }) => {
             Pricing
           </h2>
           <p className="text-muted-foreground mx-auto max-w-xl leading-snug text-balance">
-            Use Mainline for free with your whole team. Upgrade to enable
-            unlimited issues, enhanced security controls, and additional
-            features.
+            Sample plans for previewing the pricing layout.
           </p>
         </div>
 

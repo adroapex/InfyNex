@@ -50,7 +50,6 @@ const ITEMS: NavItem[] = [
   { label: "Services", href: "/services" },
   { label: "Sourcing", href: "/sourcing" },
   { label: "About Us", href: "/about" },
-  { label: "FAQ", href: "/faq" },
 ];
 
 export const Navbar = () => {
@@ -69,7 +68,7 @@ export const Navbar = () => {
         <Link href="/" className="mr-auto flex shrink-0 items-center gap-2">
           <Image
             src="/logo.svg"
-            alt="logo"
+            alt="InfyNex Electrical Industries home"
             width={94}
             height={18}
             className="dark:invert"
